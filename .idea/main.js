@@ -1,4 +1,4 @@
-console.log('Happy developing ✨')
+
 
 const firstplayer = prompt("First player's name", "First player");
 const secondplayer = prompt("Second player's name", "Second player");
