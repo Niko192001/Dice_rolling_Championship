@@ -55,7 +55,9 @@ const startDice = (loops) => {
                 times++;
                 firstPlayerStart();
             } else {
+               // Game over annoucement
                 status = 0;
+                output.textContent += `\n\n🥳 Game over! \n Final Scores:\n`;
                 output.textContent += `\n\n${firstplayer} got ${firstPlayercount}`;
                 output.textContent += `\n${secondplayer} got ${secondPlayercount}`;
 
