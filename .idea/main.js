@@ -58,6 +58,15 @@ const startDice = (loops) => {
                 status = 0;
                 output.textContent += `\n\n${firstplayer} got ${firstPlayercount}`;
                 output.textContent += `\n${secondplayer} got ${secondPlayercount}`;
+
+                //Winner announcement🎉🎉
+                if (firstPlayercount > secondPlayercount){
+                    output.textContent += `\n🏆 ${firstplayer} Wins the championship`
+                } else if (secondPlayercount > firstPlayercount){
+                    output.textContent += `\n🏆${secondplayer} Wins the championship`
+                } else {
+                    output.textContent += `\n 🤝 it's a tie well played!`;
+                }
             }
         }
     });
