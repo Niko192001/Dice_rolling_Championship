@@ -8,7 +8,7 @@ let times = 1;
 let firstPlayercount = 0;
 let secondPlayercount = 0;
 
-const randomDice = () => Math.floor(Math.random() * 7);
+const randomDice = () => Math.floor(Math.random() * 6)+1; //help came from chat in regards of changing the math.random
 
 const output = document.getElementById("output");
 
